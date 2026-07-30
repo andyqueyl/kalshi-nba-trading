@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/
+.pytest_cache/
+.DS_Store
+data/cdn_cache/
+configs/live.json
+configs/strategy.json
+*.key
+*.pem

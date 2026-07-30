@@ -1,0 +1,25 @@
+{
+  "initial_cash": 10000,
+  "feature": {
+    "possession_window": 12,
+    "bench_stint_window": 10
+  },
+  "strategy": {
+    "entry_threshold": 0.55,
+    "exit_threshold": 0.2,
+    "bench_weight": 1.2,
+    "pace_weight": 0.35,
+    "benchmark_possession_seconds": 15.0,
+    "max_spread_cents": 6.0,
+    "order_size": 1,
+    "max_yes_position": 5,
+    "max_no_position": 5,
+    "max_hold_seconds": 90,
+    "cooldown_seconds": 8,
+    "yes_maps_to_home_advantage": true
+  },
+  "execution": {
+    "slippage_cents": 0.2,
+    "fee_per_contract": 0.0
+  }
+}

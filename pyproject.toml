@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kalshi-nba-microbot"
+version = "0.1.0"
+description = "Backtestable Kalshi strategy focused on bench impact and possession pace"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+live = [
+  "kalshi_python_sync>=0.1.0"
+]
+
+[tool.setuptools]
+packages = ["kalshi_algo", "kalshi_algo.live"]

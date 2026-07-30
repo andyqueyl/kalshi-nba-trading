@@ -1,0 +1,42 @@
+{
+  "kalshi": {
+    "env": "demo",
+    "api_key_id": "PUT_KEY_ID_HERE",
+    "private_key_path": "/ABS/PATH/TO/private.key",
+    "market_ticker": "PUT_MARKET_TICKER_HERE"
+  },
+  "live": {
+    "dry_run": true,
+    "quote_poll_seconds": 2.0,
+    "replay_mode": true,
+    "replay_path": "data/sample_nba_events.jsonl",
+    "replay_realtime": false,
+    "replay_speed": 1.0,
+    "game_id": null
+  },
+  "backtest": {
+    "initial_cash": 10000,
+    "feature": {
+      "possession_window": 12,
+      "bench_stint_window": 10
+    },
+    "strategy": {
+      "entry_threshold": 0.55,
+      "exit_threshold": 0.2,
+      "bench_weight": 1.2,
+      "pace_weight": 0.35,
+      "benchmark_possession_seconds": 15.0,
+      "max_spread_cents": 6.0,
+      "order_size": 1,
+      "max_yes_position": 5,
+      "max_no_position": 5,
+      "max_hold_seconds": 90,
+      "cooldown_seconds": 8,
+      "yes_maps_to_home_advantage": true
+    },
+    "execution": {
+      "slippage_cents": 0.2,
+      "fee_per_contract": 0.0
+    }
+  }
+}
